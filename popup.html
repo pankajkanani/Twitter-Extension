@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>GM Bot</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <div class="popup-header">
+      <div class="popup-header-left">
+        <div class="bot-logo">GM</div>
+        <div>
+          <div class="bot-title">GM Bot</div>
+          <div class="bot-by">By <a href="https://x.com/dhiya_000" target="_blank" style="color:#1da1f2;text-decoration:none;">xtensions.pro</a></div>
+        </div>
+      </div>
+      <div class="popup-header-right">
+        Version: 10.5
+      </div>
+    </div>
+    <div class="popup-main">
+      <div class="main-title">GM from around the <span style="font-size:1.2em;">🌍</span></div>
+      <div class="main-desc">Let's spread some good vibes ✨</div>
+      <div class="pro-box">
+        <div class="pro-title">Reply without the watermark!</div>
+        <button class="pro-btn" onclick="window.open('https://x.com/dhiya_000', '_blank')">
+          Let's Go PRO! <span class="pro-emoji">✏️</span>
+        </button>
+        <div class="pro-note">Already signed up for Pro?</div>
+      </div>
+      <a class="open-x-btn" href="https://x.com/dhiya_000" target="_blank">
+        Open <span style="font-family:Arial;font-weight:700;">𝕏</span>
+      </a>
+      <a class="settings-btn" id="openSettings">
+        <span class="settings-gear">⚙️</span> Settings
+      </a>
+      <button id="startBot" class="btn-main" type="button">Start Bot</button>
+      <button id="stopBot" class="btn-main" type="button">Stop Bot</button>
+
+      <div id="status"></div>
+      <div class="gm-link-desc">See all GM/GN tweets in Hindi & English:</div>
+      <a class="gm-link gm-link-btn" href="https://x.com/search?q=filter%3Afollows%20-filter%3Areplies%20-filter%3Aquote%20lang%3Ahi%20(%22%E0%A4%AA%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%A4%22%20OR%20%22%E0%A4%B8%E0%A5%81%E0%A4%AC%E0%A4%B9%22%20OR%20%22morning%22%20OR%20%22%E0%A4%A6%E0%A5%8B%E0%A4%AA%E0%A4%B9%E0%A4%B0%22%20OR%20%22afternoon%22%20OR%20%22%E0%A4%B6%E0%A4%BE%E0%A4%AE%22%20OR%20%22evening%22%20OR%20%22%E0%A4%B0%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%22%20OR%20%22%E0%A4%B0%E0%A4%BE%E0%A4%A4%22%20OR%20%22night%22%20OR%20%22%E0%A4%B0%E0%A4%BE%E0%A4%AE%22%20OR%20%22ram%22%20OR%20%22%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%A6%E0%A5%87%E0%A4%B5%22%20OR%20%22mahadev%22%20OR%20%22%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AE%22%20OR%20%22shyam%22%20OR%20%22%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A3%22%20OR%20%22krishna%22%20OR%20%22%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%A8%22%20OR%20%22hanuman%22%20OR%20%22%E0%A4%97%E0%A4%A3%E0%A5%87%E0%A4%B7%22%20OR%20%22ganesh%22%20OR%20%22%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%87%22%20OR%20%22radhe%22%20OR%20%22%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BE%22%20OR%20%22radha%22)&src=typed_query&f=live" target="_blank">
+        <span style="font-size:1.2em;">🔎</span> GM / GN Search on 𝕏 &rarr;
+      </a>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

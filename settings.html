@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quick Reply Settings</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Fonts for modern look -->
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="settings.css">
+  
+  <script src="data.js"></script>
+  <script src="settings.js"></script>
+</head>
+<body>
+  <div class="main-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Enable/Disable Reply Buttons</h2>
+      <form id="settingsForm"></form>
+      <button id="saveBtn" class="btn-main">Save</button>
+      <div id="status"></div>
+    </aside>
+    <!-- Main Content -->
+    <main class="main-content">
+      <h2>Edit Greetings Data</h2>
+      <div id="greetingsTableContainer"></div>
+      <section class="about-section">
+        <h1>Twitter Quick Reply Extension Bot</h1>
+        <p>
+          <b>Twitter Quick Reply</b> is a Chrome extension designed to help you reply faster and more efficiently on Twitter. Instantly insert greetings, emojis, and custom messages with a single click. Perfect for social media managers, brands, and anyone who wants to save time and boost engagement!
+        </p>
+        <p>
+          <b>Features:</b>
+          <ul>
+            <li>Enable or disable reply buttons for different greeting categories.</li>
+            <li>Customize your reply message with prefixes, emojis, and postfixes.</li>
+            <li>Like posts automatically when replying.</li>
+            <li>Easy-to-use, modern and responsive interface.</li>
+          </ul>
+        </p>
+        <h2>
+          Upgrade to <span class="pro-badge">PRO</span>
+        </h2>
+        <p>
+          Unlock advanced features with <b>Twitter Quick Reply PRO</b>:
+          <ul class="pro-features-list">
+            <li>Unlimited custom greeting categories and replies</li>
+            <li>Bulk import/export of reply templates</li>
+            <li>Priority support and early access to new features</li>
+            <li>Advanced analytics for your replies</li>
+            <li>And much more!</li>
+          </ul>
+        </p>
+        <p>
+          <i>Ready to supercharge your Twitter workflow? <b>Upgrade to PRO</b> from the Chrome Web Store soon!</i>
+        </p>
+      </section>
+      <!-- <section class="greeting-editor-section">
+        <div id="typeTabs" class="tabs"></div>
+        <button id="addGreetingTypeBtn" style="margin-bottom: 1em;">+ Add Greeting Type</button>
+        <div id="editor"></div>
+        <h2>JSON Output</h2>
+        <textarea id="jsonOutput" readonly></textarea>
+      </section> -->
+    </main>
+  </div>
+</body>
+</html>
